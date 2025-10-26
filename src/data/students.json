@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Arun Kumar",
+    "department": "Computer Science",
+    "year": "3rd Year",
+    "email": "arun.cs@example.com",
+    "phone": "9876543210"
+  },
+  {
+    "id": 2,
+    "name": "Meena Devi",
+    "department": "Information Technology",
+    "year": "2nd Year",
+    "email": "meena.it@example.com",
+    "phone": "9090875654"
+  },
+  {
+    "id": 3,
+    "name": "Sanjay R",
+    "department": "Electronics and Communication",
+    "year": "1st Year",
+    "email": "sanjay.ec@example.com",
+    "phone": "9988776655"
+  },
+  {
+    "id": 4,
+    "name": "Priya Shree",
+    "department": "Mechanical Engineering",
+    "year": "4th Year",
+    "email": "priya.me@example.com",
+    "phone": "9003201234"
+  }
+]
